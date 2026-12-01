@@ -109,13 +109,14 @@
 
     <div class="wrap">
       <div class="project-cover">
-        <img src="../assets/img/projects/timeless/menu.webp"
-             alt="The Timeless main menu - options drawn as stars in a nebula"
-             width="1600" height="893">
+        <img src="../assets/img/projects/timeless/key-art.webp"
+             alt="Timeless key art - the gold TIMELESS logo beside a giant cracked pocket watch, half blue and half red, over floating islands in the stars"
+             width="1232" height="706">
       </div>
 
       <dl class="facts">
-        <div><dt>Status</dt><dd>In development</dd></div>
+        <div><dt>Status</dt><dd>In development (Beta V1.0)</dd></div>
+        <div><dt>Floors</dt><dd>3, with 138 rooms</dd></div>
         <div><dt>Engine</dt><dd>Custom, on Pygame</dd></div>
         <div><dt>Codebase</dt><dd>~43,000 lines</dd></div>
         <div><dt>Upgrades</dt><dd>94</dd></div>
@@ -133,7 +134,14 @@
           Most roguelikes hand you a health bar and a timer and the two have nothing
           to do with each other. So why not just smash them together? That bar across
           the bottom isn&rsquo;t counting down to a game over, it IS your life. Take a
-          hit, lose seconds. Kill something, buy them back.
+          hit, lose seconds. Clear the room, win ten back.
+        </p>
+
+        <p>
+          And it&rsquo;s tight! Your clock tops out at 30 seconds, every kill holds
+          it still for a breath, and if you hang around too long the room starts
+          getting OLD around you: it darkens, cracks, crumbles at the edges, and the
+          enemies speed up.
         </p>
 
         <p>
@@ -147,39 +155,115 @@
 
       <div class="shots">
         <figure class="shot shot-wide">
-          <img src="../assets/img/projects/timeless/floor1.webp" alt="Floor 1, a Time Rift room - the player fighting among black holes with the timer bar at the bottom" loading="lazy" width="1600" height="898">
-          <figcaption><b>Floor 1 &mdash; a Time Rift room</b></figcaption>
+          <img src="../assets/img/projects/timeless/hearth.webp" alt="Floor 1, the Hearth - a fight on a purple floating island, a gold attack warning and the parry ring, with the pocket-watch timer at the bottom" loading="lazy" width="1600" height="900">
+          <figcaption><b>Floor 1 &mdash; the Hearth</b></figcaption>
         </figure>
-        <figure class="shot shot-wide">
-          <img src="../assets/img/projects/timeless/floor2.webp" alt="Floor 2, a red crystal room with elite enemies" loading="lazy" width="1600" height="896">
-          <figcaption><b>Floor 2</b></figcaption>
+        <figure class="shot">
+          <img src="../assets/img/projects/timeless/echo-archive.webp" alt="Floor 2, the Echo Archive - a fight under red bookshelves, warnings with a gold edge" loading="lazy" width="1600" height="900">
+          <figcaption><b>Floor 2 &mdash; the Echo Archive</b></figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="../assets/img/projects/timeless/observatory.webp" alt="Floor 3, the Observatory - a fight among brass gears, with crit numbers popping" loading="lazy" width="1600" height="900">
+          <figcaption><b>Floor 3 &mdash; the Observatory</b></figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="../assets/img/projects/timeless/monolith.webp" alt="The Monolith, a mini-boss, charging up inside its gold warning ring in the Echo Archive" loading="lazy" width="1600" height="900">
+          <figcaption><b>The Monolith (mini-boss)</b></figcaption>
         </figure>
       </div>
 
       <div class="project-body">
-        <h2>The run map is a constellation</h2>
+        <h2>Each floor is a clock</h2>
 
         <p>
-          Between rooms you pick your path across a star chart. Crossed swords are
-          fights, books are lore, the coin pouch is a shop &mdash; and way up at the
-          top of the map, drawn in silhouette long before you get anywhere near her,
-          is the boss.
+          Every room is one screen now, a little island floating in the stars, with
+          the enemies placed on purpose. And the map is gone! I played a build with a
+          clock between rooms and wrote down &ldquo;the clock is sick, we should make
+          it only the clock&rdquo; and that&rsquo;s what we did.
         </p>
 
         <p>
-          Putting the boss on the map from room one was such a small change and it
-          did SO much. You spend the entire floor watching her get closer.
+          Every door moves the hand half an hour, and the boss waits at 12. Between
+          every room you see the floor&rsquo;s clock jump forward and tell you
+          what&rsquo;s next. Five or six times a floor you get two doors to choose
+          from, and there are two shops on the way.
         </p>
       </div>
 
       <div class="shots">
         <figure class="shot">
-          <img src="../assets/img/projects/timeless/map.webp" alt="The floor map drawn as a constellation of linked nodes" loading="lazy" width="1600" height="900">
-          <figcaption><b>The floor map</b></figcaption>
+          <img src="../assets/img/projects/timeless/clock.webp" alt="The clock between rooms - the hand has just jumped to the next hour, and the next room, CLASH, is named on the dial" loading="lazy" width="1600" height="900">
+          <figcaption><b>The clock between rooms</b></figcaption>
         </figure>
         <figure class="shot">
-          <img src="../assets/img/projects/timeless/modes.webp" alt="Mode select - Normal, Endless and Tutorial orbiting a black hole" loading="lazy" width="1600" height="900">
-          <figcaption><b>Mode select</b></figcaption>
+          <img src="../assets/img/projects/timeless/room-grown-old.webp" alt="A room grown old after twenty seconds of fighting - cracks, a darker floor and crumbling edges" loading="lazy" width="1600" height="900">
+          <figcaption><b>A room grown old</b></figcaption>
+        </figure>
+      </div>
+
+      <div class="project-body">
+        <h2>The rooms fight back</h2>
+
+        <p>
+          About one fight room in three has a hazard now, and they&rsquo;re all built
+          around time. Tick-Tock&rsquo;s pendulums, the Armillary that throws your own
+          shots back out four ways, The Held Second that freezes your bullets in a
+          ring, The Second Hand sweeping the room, a stack of Falling Ledgers you can
+          tip onto enemies, The Call with its ringing phone and its wave, and
+          Yesterday&rsquo;s You, an echo of you replaying your shots.
+        </p>
+
+        <p>
+          Every enemy and mini-boss moves in a fixed pattern too, with no dice at all,
+          so if something hits you it&rsquo;s because you haven&rsquo;t learned it yet,
+          not because the game rolled badly. And every hazard that can hurt you opens
+          its warning with the same gold click, so you always know it&rsquo;s coming!
+        </p>
+      </div>
+
+      <div class="shots">
+        <figure class="shot">
+          <img src="../assets/img/projects/timeless/tick-tock.webp" alt="Tick-Tock - a pendulum mid swing through an Observatory room, its gold warning still showing" loading="lazy" width="1600" height="900">
+          <figcaption><b>Tick-Tock</b></figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="../assets/img/projects/timeless/falling-ledgers.webp" alt="Falling Ledgers - a stack of books tipping onto an enemy in the Echo Archive" loading="lazy" width="1600" height="900">
+          <figcaption><b>Falling Ledgers</b></figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="../assets/img/projects/timeless/held-second.webp" alt="The Held Second - a ring of stopped time holding the player's shots in the air" loading="lazy" width="1600" height="900">
+          <figcaption><b>The Held Second</b></figcaption>
+        </figure>
+      </div>
+
+      <div class="project-body">
+        <h2>A pocket watch for everything</h2>
+
+        <p>
+          Your time is a pocket watch at the bottom of the screen, the floor&rsquo;s
+          clock sits in the corner, and TAB opens the whole watch with your Orbs set
+          in it like jewels. The shop, CHOOSE AN ORB, the Sacrifice, Settings, pause,
+          the end screens and the Time Tree all got the watch look. Your shots even
+          change with the Orbs you carry, so a late build LOOKS like a late build!
+        </p>
+      </div>
+
+      <div class="shots">
+        <figure class="shot shot-wide">
+          <img src="../assets/img/projects/timeless/pocket-watch.webp" alt="The TAB pocket watch - run stats on the left, the floor clock and the route in the middle, the Orbs set as jewels on the right" loading="lazy" width="1600" height="900">
+          <figcaption><b>TAB &mdash; the pocket watch</b></figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="../assets/img/projects/timeless/shop.webp" alt="The shop, TEMPORAL EXCHANGE - Orbs around a clock face, one selected with its price" loading="lazy" width="1600" height="900">
+          <figcaption><b>The shop</b></figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="../assets/img/projects/timeless/choose-an-orb.webp" alt="CHOOSE AN ORB - three Orbs on a clock face with the chosen one's card open" loading="lazy" width="1600" height="900">
+          <figcaption><b>Choose an Orb</b></figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="../assets/img/projects/timeless/full-build.webp" alt="A late build with nine Orbs - the shots show which Orbs the player carries" loading="lazy" width="1600" height="900">
+          <figcaption><b>A late build</b></figcaption>
         </figure>
       </div>
 
@@ -200,7 +284,7 @@
 
         <p>
           Here&rsquo;s my favourite part though: <strong>the constellation rotates every
-          few runs.</strong> Taurus is up for two more runs, then something else takes
+          three runs.</strong> Aries is up for one more run, then something else takes
           over with different slots and a different set bonus. So there&rsquo;s no
           optimal build you solve once and spam forever &mdash; it MOVES, and you have
           to plan around whatever is in the sky right now.
@@ -224,16 +308,8 @@
 
       <div class="shots">
         <figure class="shot shot-wide">
-          <img src="../assets/img/projects/timeless/timetree.webp" alt="The Time Tree - the Taurus constellation with orb slots and a list of Astral Relics" loading="lazy" width="1600" height="895">
+          <img src="../assets/img/projects/timeless/time-tree.webp" alt="The Time Tree on its sky of stars - the Aries constellation in a gold ring, with the list of Astral Relics and the Time Crystals count on the right" loading="lazy" width="1600" height="900">
           <figcaption><b>The Time Tree</b></figcaption>
-        </figure>
-        <figure class="shot">
-          <img src="../assets/img/projects/timeless/codex-enemies.webp" alt="The Codex enemies page showing every enemy and mini-boss" loading="lazy" width="1600" height="899">
-          <figcaption><b>Codex &mdash; enemies</b></figcaption>
-        </figure>
-        <figure class="shot">
-          <img src="../assets/img/projects/timeless/codex-upgrades.webp" alt="The Codex upgrades page, mostly still locked" loading="lazy" width="1600" height="901">
-          <figcaption><b>Codex &mdash; upgrades</b></figcaption>
         </figure>
       </div>
 
@@ -288,7 +364,7 @@
             literally holding it. The fight walks through eight planet phases, Mercury
             to Neptune, each with its own hazard, and finishes inside a black hole.
           </li>
-          <li><strong>TimeReaper.</strong> Floor two&rsquo;s answer to a player who has gotten a little too comfortable.</li>
+          <li><strong>Ultima Hora.</strong> Floor two&rsquo;s answer to a player who has gotten a little too comfortable.</li>
           <li><strong>Chronarch.</strong> The last one. Good luck!</li>
         </ul>
 
@@ -300,6 +376,25 @@
           the meaner option. The fight is so much better for it.
         </p>
 
+        <p>
+          Right now all three are being rebuilt. They&rsquo;re big, they need to be
+          perfect, and I don&rsquo;t want to show them until they are. So my three pets
+          are filling in! Ace (my black dog) on the Hearth, Storm (my white dog) in the
+          Echo Archive, and Honey (my cat) in the Observatory. They get the real boss
+          intro and the real boss room, your bullets turn into hearts, and you fill up
+          their boss bar instead of hurting them, because obviously nobody is hurting
+          my pets.
+        </p>
+      </div>
+
+      <div class="shots">
+        <figure class="shot shot-wide">
+          <img src="../assets/img/projects/timeless/pet-storm.webp" alt="Storm, a white dog, standing in for the Floor 2 boss beside a wooden WIP sign, with the boss bar still empty" loading="lazy" width="1600" height="900">
+          <figcaption><b>Storm, filling in on Floor 2</b></figcaption>
+        </figure>
+      </div>
+
+      <div class="project-body">
         <h2>Where it is now</h2>
 
         <p>
