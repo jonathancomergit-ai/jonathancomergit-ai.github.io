@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <title>Timeless - Jonjoe1001</title>
-  <meta name="description" content="A twin-stick roguelike where the clock IS your health bar - you don&#39;t lose hit points, you lose time. Custom Python engine, a zodiac upgrade tree, 109 Orbs, three bosses. In development.">
+  <meta name="description" content="A twin-stick roguelike where the clock IS your health bar - you don&#39;t lose hit points, you lose time. Every floor is a clock, the rooms fight back, and it all runs on my own Python engine. In development.">
 
   <meta property="og:title" content="Timeless - a roguelike where time is your health">
-  <meta property="og:description" content="A twin-stick roguelike where the clock IS your health bar - you don&#39;t lose hit points, you lose time. Custom Python engine, a zodiac upgrade tree, 109 Orbs, three bosses.">
+  <meta property="og:description" content="A twin-stick roguelike where the clock IS your health bar - you don&#39;t lose hit points, you lose time. Every floor is a clock, the rooms fight back, and it all runs on my own Python engine.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://jonjoe1001.dev/projects/timeless.html">
   <meta property="og:site_name" content="Jonjoe1001">
@@ -33,7 +33,7 @@
     "@context": "https://schema.org",
     "@type": "VideoGame",
     "name": "Timeless",
-    "description": "A twin-stick roguelike where the clock IS your health bar - you don't lose hit points, you lose time. Custom Python engine, a zodiac upgrade tree, 109 Orbs, three bosses. In development.",
+    "description": "A twin-stick roguelike where the clock IS your health bar - you don't lose hit points, you lose time. Every floor is a clock, the rooms fight back, and it all runs on my own Python engine. In development.",
     "url": "https://jonjoe1001.dev/projects/timeless.html",
     "image": "https://jonjoe1001.dev/assets/img/covers/timeless.webp",
     "genre": [
@@ -275,8 +275,9 @@
         </p>
 
         <p>
-          Every run you earn Astral Relics &mdash; Magnetism, Oracle, Parasite,
-          Gambler, Cascade, Reaper, Void, Mirror &mdash; and each one carries an
+          Every run earns you Time Crystals, and you spend them on Astral Relics
+          (Magnetism, Oracle, Parasite, Gambler, Cascade, Reaper, Void, Mirror and
+          more!). Each one carries an
           elemental affinity: Earth, Air, Fire, Water, Chaos or Void. You drag them
           into the slots of whatever constellation is currently in the sky. Fill
           every slot and the constellation fires its own bonus on top of the relics.
@@ -319,17 +320,17 @@
         <p>
           There is no Unity or Godot under this thing. Pygame gives you a window, a
           surface and an event loop, and that&rsquo;s about it. Everything above that
-          &mdash; camera, room streaming, collision, particles, the UI layer, saves,
+          &mdash; camera, rooms, collision, particles, the UI layer, saves,
           controller remapping &mdash; I had to write myself.
         </p>
 
         <p>
           Which was the whole point! I wanted to know how all the parts I&rsquo;d always
           taken for granted actually work. It also means the whole thing bends to
-          whatever I want: the world runs at a fixed scale of
-          <code>20 pixels = 1 metre</code>, rooms come in five sizes from
-          <code>compact</code> to <code>tall</code>, and boss arenas are just
-          double-size rooms.
+          whatever I want. The world runs at a fixed scale of
+          <code>20 pixels = 1 metre</code>, and when I decided every room should fit
+          on ONE screen, I didn&rsquo;t have to fight somebody else&rsquo;s engine to
+          do it!
         </p>
 
         <h3>The room editor</h3>
@@ -342,9 +343,8 @@
         </p>
 
         <p>
-          Every single room in Timeless was built in that editor. Tooling first,
-          content second &mdash; I&rsquo;d make that trade again on anything this size,
-          no question.
+          Tooling first, content second &mdash; I&rsquo;d make that trade again on
+          anything this size, no question.
         </p>
 
         <h2>The bosses</h2>
@@ -356,16 +356,14 @@
 
         <ul>
           <li>
-            <strong>Via Lactea, Goddess of the Galaxy.</strong> She opens by making a
-            deal: <em>&ldquo;Hush, little spark. I make a deal &mdash; your time
-            slows. Your end is mine.&rdquo;</em> Your clock then drains at an eighth of
-            the normal rate for the whole fight. It&rsquo;s a mechanical change wearing a
-            story as a costume &mdash; time behaves differently because a god is
-            literally holding it. The fight walks through eight planet phases, Mercury
-            to Neptune, each with its own hazard, and finishes inside a black hole.
+            <strong>Via Lactea, Mother of Creation.</strong> She makes you a deal:
+            your time slows, and your ending is hers. Your clock drains at an eighth
+            of the normal rate while she holds it. It&rsquo;s a mechanic wearing a
+            story as a costume (time acts different because a god is literally
+            holding it!) and I love it.
           </li>
-          <li><strong>Ultima Hora.</strong> Floor two&rsquo;s answer to a player who has gotten a little too comfortable.</li>
-          <li><strong>The Chronarch.</strong> The last one. Good luck!</li>
+          <li><strong>Ultima Hora, the Gate Watcher.</strong> The last hour. When you get to the end of time, who else did you expect to find?</li>
+          <li><strong>The Chronarch, the Master of All.</strong> The god of time himself. Good luck!</li>
         </ul>
 
         <p>
@@ -377,17 +375,18 @@
         </p>
 
         <p>
-          Right now all three are being rebuilt. They&rsquo;re big, they need to be
-          perfect, and I don&rsquo;t want to show them until they are.
+          And right now all three are being rebuilt AGAIN! They&rsquo;re big, they
+          need to be perfect, and I don&rsquo;t want to show them until they are.
         </p>
 
         <h2>Where it is now</h2>
 
         <p>
-          Timeless is <strong>in development</strong>. It builds, it runs, it&rsquo;s got
-          a Steam depot with achievements, leaderboards and cloud saves all wired up,
-          and it&rsquo;s been through a playtest. It is NOT out yet, and honestly
-          I&rsquo;d much rather it land finished than land soon.
+          Timeless is <strong>in development</strong>, and the newest build is Beta
+          V1.0 (The Timeless Update!), the one my playtesters are on. It&rsquo;s got a
+          Steam depot with achievements, leaderboards and cloud saves all wired up.
+          It is NOT out yet, and honestly I&rsquo;d much rather it land finished than
+          land soon.
         </p>
 
         <p>
